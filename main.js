@@ -1,25 +1,18 @@
-import { createIcons, ArrowLeft, Menu, FileSpreadsheet, Blocks, Clock, LayoutDashboard, Users, Zap, CreditCard, Bot, Wrench, Quote, Plus, Linkedin, Twitter, Instagram } from 'lucide';
+import { createIcons, ArrowLeft, Menu, FileSpreadsheet, Blocks, Clock, LayoutDashboard, Users, Zap, CreditCard, Bot, Wrench, Quote, Plus, Linkedin, Twitter, Instagram, Mail } from 'lucide';
 
 // Initialize Lucide icons
 createIcons({
   icons: {
-    ArrowLeft,
-    Menu,
-    FileSpreadsheet,
-    Blocks,
-    Clock,
-    LayoutDashboard,
-    Users,
-    Zap,
-    CreditCard,
-    Bot,
-    Wrench,
-    Quote,
-    Plus,
-    Linkedin,
-    Twitter,
-    Instagram
+    ArrowLeft, Menu, FileSpreadsheet, Blocks, Clock,
+    LayoutDashboard, Users, Zap, CreditCard, Bot, Wrench,
+    Quote, Plus, Linkedin, Twitter, Instagram, Mail
   }
+});
+
+// #08 — Frosted glass navbar on scroll
+window.addEventListener('scroll', () => {
+  const nav = document.querySelector('.navbar');
+  nav.classList.toggle('scrolled', window.scrollY > 20);
 });
 
 // Mobile Menu Toggle
@@ -28,34 +21,39 @@ const navLinks = document.querySelector('.nav-links');
 
 if (hamburger) {
   hamburger.addEventListener('click', () => {
-    // Basic toggle for now (could be expanded with CSS animation classes)
-    const isDisplayed = navLinks.style.display === 'flex';
-    navLinks.style.display = isDisplayed ? 'none' : 'flex';
-    navLinks.style.flexDirection = 'column';
-    navLinks.style.position = 'absolute';
-    navLinks.style.top = '100%';
-    navLinks.style.right = '0';
-    navLinks.style.background = 'rgba(13, 15, 26, 0.95)';
-    navLinks.style.width = '100%';
-    navLinks.style.padding = '1rem';
-    navLinks.style.borderBottom = '1px solid var(--card-border)';
+    const isOpen = navLinks.classList.contains('mobile-open');
+    if (isOpen) {
+      navLinks.classList.remove('mobile-open');
+      navLinks.style.display = 'none';
+    } else {
+      navLinks.classList.add('mobile-open');
+      navLinks.style.display = 'flex';
+      navLinks.style.flexDirection = 'column';
+      navLinks.style.position = 'absolute';
+      navLinks.style.top = '100%';
+      navLinks.style.right = '0';
+      navLinks.style.left = '0';
+      navLinks.style.background = 'rgba(13, 15, 26, 0.97)';
+      navLinks.style.padding = '1rem 2rem';
+      navLinks.style.borderBottom = '1px solid rgba(255,255,255,0.06)';
+      navLinks.style.gap = '1rem';
+    }
   });
 }
 
 // FAQ Accordion
 const faqItems = document.querySelectorAll('.faq-item');
-
 faqItems.forEach(item => {
   const question = item.querySelector('.faq-question');
   const answer = item.querySelector('.faq-answer');
 
   question.addEventListener('click', () => {
     const isActive = item.classList.contains('active');
-    
-    // Close all other items
-    faqItems.forEach(otherItem => {
-      otherItem.classList.remove('active');
-      otherItem.querySelector('.faq-answer').style.maxHeight = null;
+
+    // Close all
+    faqItems.forEach(other => {
+      other.classList.remove('active');
+      other.querySelector('.faq-answer').style.maxHeight = null;
     });
 
     if (!isActive) {
@@ -70,10 +68,9 @@ const form = document.getElementById('booking-form');
 if (form) {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
-    // Simulate booking form logic. Usually integrates with Calendly/Formspree.
     const button = form.querySelector('.btn-submit');
     const originalText = button.textContent;
-    button.textContent = 'הבקשה נשלחה בהצלחה!';
+    button.textContent = 'הבקשה נשלחה בהצלחה! ✓';
     button.style.background = '#27c93f';
     button.style.color = '#fff';
     setTimeout(() => {
@@ -85,44 +82,13 @@ if (form) {
   });
 }
 
-// Scroll Reveals using Intersection Observer
-const observerOptions = {
-  root: null,
-  rootMargin: '0px',
-  threshold: 0.1
-};
-
-const observer = new IntersectionObserver((entries, observer) => {
+// #02 — Scroll Reveal using IntersectionObserver
+const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'translateY(0)';
-      
-      // Trigger process line animation if it's the process section
-      if (entry.target.id === 'how-it-works') {
-        entry.target.querySelector('.process-steps').classList.add('animate');
-      }
-      
-      observer.unobserve(entry.target);
+      entry.target.classList.add('visible');
     }
   });
-}, observerOptions);
+}, { threshold: 0.1 });
 
-// Select elements to reveal
-const revealElements = document.querySelectorAll('.card, .step, .section h2, .section .section-subtext, .faq-item, .contact-card');
-
-revealElements.forEach(el => {
-  // Set initial state
-  el.style.opacity = '0';
-  el.style.transform = 'translateY(30px)';
-  el.style.transition = 'all 0.6s cubic-bezier(0.16, 1, 0.3, 1)';
-  
-  observer.observe(el);
-});
-
-// Observe specific sections for custom animations
-const processSection = document.getElementById('how-it-works');
-if (processSection) {
-  observer.observe(processSection);
-}
-
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
