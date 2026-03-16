@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoDash AI | אוטומציה ודאשבורדים לעסקים</title>
+    <meta name="description" content="אנו בונים דאשבורדים ו-CRM מותאמים אישית לעסקים עם אינטגרציות ואוטומציות מתקדמות." />
+    
+    <!-- Google Fonts: Syne, DM Sans, Heebo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Heebo:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">AutoDash AI</div>
+        <div class="nav-links">
+          <a href="#services">שירותים</a>
+          <a href="#how-it-works">איך זה עובד</a>
+          <a href="#faq">שאלות נפוצות</a>
+          <a href="#contact" class="btn-outline">קבע שיחה</a>
+        </div>
+        <button class="hamburger" aria-label="תפריט ניווט">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">אוטומציה לעסקים חכמים</span>
+        <h1>תפסיקו לנהל את העסק שלכם על גבי <span class="text-gradient">אקסלים</span>.</h1>
+        <p class="subtext">אנו בונים דאשבורדים, מערכות CRM ואוטומציות מותאמות אישית. פנו זמן, הפחיתו טעויות וקבלו שליטה מלאה על הנתונים שלכם במקום אחד.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn-primary" id="hero-cta-btn">קבע שיחת ייעוץ חינם <i data-lucide="arrow-left"></i></a>
+          <a href="#services" class="btn-secondary">גלו את השירותים שלנו <i data-lucide="arrow-left"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="dashboard-mock">
+          <!-- CSS-only dashboard mock -->
+          <div class="mock-header">
+            <div class="mock-dots">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="mock-body">
+            <div class="mock-sidebar"></div>
+            <div class="mock-main">
+              <div class="mock-pills">
+                <span class="mock-pill">Stripe</span>
+                <span class="mock-pill">Notion</span>
+                <span class="mock-pill">Slack</span>
+              </div>
+              <div class="mock-chart-container">
+                <div class="mock-bars">
+                  <div class="bar" style="height: 40%"></div>
+                  <div class="bar" style="height: 60%"></div>
+                  <div class="bar" style="height: 30%"></div>
+                  <div class="bar" style="height: 80%"></div>
+                  <div class="bar" style="height: 50%"></div>
+                  <div class="bar" style="height: 100%"></div>
+                </div>
+              </div>
+              <div class="mock-rows">
+                <div class="mock-row">
+                  <div class="row-label">מכירות החודש</div>
+                  <div class="row-value">₪45,000</div>
+                </div>
+                <div class="mock-row">
+                  <div class="row-label">לידים חדשים</div>
+                  <div class="row-value">124</div>
+                </div>
+                <div class="mock-row">
+                  <div class="row-label">משימות פתוחות</div>
+                  <div class="row-value">12</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+<!-- The Problem Section -->
+    <section id="problem" class="section">
+      <div class="container text-center">
+        <span class="eyebrow">הבעיה</span>
+        <h2>העסק שלכם פועל על אוטומט, אבל אתם הנהג.</h2>
+        <p class="section-subtext">אתם משקיעים שעות בהעתקת נתונים, עדכון אקסלים, וחיפוש מידע במערכות שונות. זה עולה לכם בזמן ובכסף.</p>
+        
+        <div class="grid grid-3 problem-cards">
+          <div class="card">
+            <div class="card-icon"><i data-lucide="file-spreadsheet"></i></div>
+            <h3>גיהנום של אקסלים</h3>
+            <p>העסק שלכם תלוי יותר מדי בגיליונות אלקטרוניים שבורים ומסורבלים.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i data-lucide="blocks"></i></div>
+            <h3>מערכות לא מדברות</h3>
+            <p>הלידים בלקוח, התשלומים בסליקה, והמשימות במערכת אחרת.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i data-lucide="clock"></i></div>
+            <h3>עבודת נמלים</h3>
+            <p>שעות של עבודה ידנית שחזרתית שדורשת מכם פוקוס מיותר.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="section section-alt">
+      <div class="container text-center">
+        <span class="eyebrow">התהליך</span>
+        <h2>איך מתחילים לעבוד איתנו?</h2>
+        <p class="section-subtext">תהליך פשוט, שקוף ומהיר כדי להעביר את העסק שלכם למאה ה-21.</p>
+        
+        <div class="process-steps">
+          <div class="process-line"></div>
+          <div class="step">
+            <div class="step-number">1</div>
+            <h4>שיחת היכרות</h4>
+            <p>מבינים את הבעיות בעסק ובונים תוכנית.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <h4>אפיון ועיצוב</h4>
+            <p>מתכננים את האוטומציה או הדאשבורד המושלם.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <h4>פיתוח מהיר</h4>
+            <p>בונים ומחברים את כל המערכות ברקע.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">4</div>
+            <h4>השקה ותמיכה</h4>
+            <p>העסק שלכם רץ על אוטומט עם תמיכה מלאה.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container text-center">
+        <span class="eyebrow">היכולות</span>
+        <h2>מה אנחנו בונים?</h2>
+        <p class="section-subtext">פתרונות טכנולוגיים שמתאימים בדיוק למידות של העסק שלכם, לא יותר ולא פחות.</p>
+        
+        <div class="grid grid-3">
+          <div class="card card-service">
+            <div class="card-icon"><i data-lucide="layout-dashboard"></i></div>
+            <h3>דאשבורדים מותאמים</h3>
+            <p>לוחות בקרה בזמן אמת המציגים פיננסים, לידים וביצועים ממספר פלטפורמות במקום אחד.</p>
+          </div>
+          <div class="card card-service">
+            <div class="card-icon"><i data-lucide="users"></i></div>
+            <h3>מערכות CRM</h3>
+            <p>ניהול צד לקוח חכם שעוקב אחרי כל אינטראקציה, ללא דמי רשיון חודשיים לעובד.</p>
+          </div>
+          <div class="card card-service">
+            <div class="card-icon"><i data-lucide="zap"></i></div>
+            <h3>אוטומציות שיווק אישי</h3>
+            <p>מיילים אוטומטיים, תזכורות ופולו-אפ המבוססים על פעולות הלקוח בזמן אמת.</p>
+          </div>
+          <div class="card card-service">
+            <div class="card-icon"><i data-lucide="credit-card"></i></div>
+            <h3>אינטגרציית תשלומים</h3>
+            <p>חיבור בין Stripe/PayPal למערכת הנהלת החשבונות וניהול זרימת מזומנים אוטומטית.</p>
+          </div>
+          <div class="card card-service">
+            <div class="card-icon"><i data-lucide="bot"></i></div>
+            <h3>בינה מלאכותית לעסקים</h3>
+            <p>צ'אטבוטים, יצירת תוכן מותאמת וסיכום נתונים חכם לחיסכון בזמן.</p>
+          </div>
+          <div class="card card-service">
+            <div class="card-icon"><i data-lucide="wrench"></i></div>
+            <h3>כלים לניהול פנימי</h3>
+            <p>פורטלים לעובדים, ניהול מלאי או מעקב פרויקטים מותאמים אישית לחלוטין.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section section-alt">
+      <div class="container text-center">
+        <span class="eyebrow">לקוחות מספרים</span>
+        <h2>אל תיקחו רק את המילה שלנו.</h2>
+        <p class="section-subtext">עסקים שכבר חסכו עשרות שעות שבועיות ועברו לנהל את העסק בראש שקט.</p>
+        
+        <div class="grid grid-3">
+          <div class="card testimonial-card">
+            <div class="quote-icon"><i data-lucide="quote"></i></div>
+            <p class="quote-text">"הדאשבורד החדש נתן לנו שקיפות שלא הייתה לנו מעולם. אנחנו רואים את המכירות של החודש בזמן אמת, בלי לבקש עדכונים מהצוות."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"></div>
+              <div class="author-info">
+                <strong>ירון ת.</strong>
+                <span>מנכ"ל, סוכנות נדל"ן</span>
+              </div>
+            </div>
+          </div>
+          <div class="card testimonial-card">
+            <div class="quote-icon"><i data-lucide="quote"></i></div>
+            <p class="quote-text">"אין לי רקע טכני, והם פשוט עשו את הכל קל. הדאשבורד סליקה שלנו מושך נתונים מ-4 כלים שונים אוטומטית. חוסך לנו המון שעות."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"></div>
+              <div class="author-info">
+                <strong>מיכל ד.</strong>
+                <span>סמנכ"לית תפעול, מדיה פלוס</span>
+              </div>
+            </div>
+          </div>
+          <div class="card testimonial-card">
+            <div class="quote-icon"><i data-lucide="quote"></i></div>
+            <p class="quote-text">"הם חיברו את הסליקה, אתר לקוחות והמערכת שלנו בדרכים שלא חשבנו שאפשריות. האוטומציות לבדן החזירו את ההשקעה כבר בחודש הראשון."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"></div>
+              <div class="author-info">
+                <strong>נועם ק.</strong>
+                <span>מייסד, סטודיו לעיצוב</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- FAQ Section -->
+    <section id="faq" class="section">
+      <div class="container text-center">
+        <span class="eyebrow">שאלות נפוצות</span>
+        <h2>כל התשובות שאתם מחפשים.</h2>
+        
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>האם אני צריך לדעת לתכנת?</span>
+              <i data-lucide="plus" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>ממש לא. אנחנו מטפלים בכל הצד הטכני. התפקיד שלכם הוא להגיד לנו מה העסק שלכם צריך - אנחנו נבנה את זה.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>כמה זמן לוקח פרויקט ממוצע?</span>
+              <i data-lucide="plus" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>רוב הפרויקטים עולים לאוויר תוך 2-4 שבועות תלוי במורכבות. נספק לכם לו"ז מדויק בשיחת האפיון הראשונית.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>עם אילו מערכות אתם עובדים?</span>
+              <i data-lucide="plus" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>אנחנו מתמחים בכלים הפופולריים ביותר: Notion, Airtable, HubSpot, Stripe, Shopify, Google Sheets, Slack, Make, Zapier ועוד רבים. אם יש לזה API, נדע לחבר את זה.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>כמה זה עולה?</span>
+              <i data-lucide="plus" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>כל פרויקט מתומחר בנפרד לפי היקף. רוב הפרויקטים לעסקים קטנים ובינוניים מתחילים מ-1,500$ ועד 8,000$. נספק הצעת מחיר שקופה - ללא הפתעות.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>האם אתם מציעים תמיכה שוטפת?</span>
+              <i data-lucide="plus" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>כן. אנו מציעים חבילות ריטיינר חודשיות לתחזוקה, עדכונים, פיתוח פיצ'רים חדשים ותמיכה טכנית לאחר העלייה לאוויר.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>מה אם כבר יש לי מערכות שאני אוהב?</span>
+              <i data-lucide="plus" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>מצוין. אנחנו בונים סביב הכלים שאתם כבר רגילים אליהם - לא נבקש מכם להחליף פלטפורמות אם לא צריך.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-contact">
+      <div class="contact-card">
+        <span class="eyebrow">בואו נתחיל</span>
+        <h2>בואו נבנה משהו שבאמת עובד.</h2>
+        <p class="section-subtext">קבעו שיחת ייעוץ חינם של 30 דקות. ללא התחייבות, ללא פיצ' מכירתי מעיק - רק שיחה ישרה על מה העסק שלכם צריך.</p>
+        
+        <form class="contact-form" id="booking-form">
+          <div class="form-group">
+            <input type="text" placeholder="השם שלכם" required />
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="האימייל שלכם" required />
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="סוג העסק (לדוגמה: תוכנה, סוכנות, איקומרס)" required />
+          </div>
+          <div class="form-group">
+            <textarea rows="4" placeholder="תארו בקצרה מה אתם מנסים לבנות או לאטמת..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-submit">קבע לי את שיחת הייעוץ החינמית</button>
+        </form>
+        
+        <div class="contact-alternative">
+          <p>מעדיפים במייל? <a href="mailto:hello@autodash.ai">hello@autodash.ai</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <div class="logo">AutoDash AI</div>
+          <p class="footer-tagline">העסק שלכם, על אוטומט.</p>
+          <p class="footer-copyright">&copy; 2025 AutoDash AI בע"מ</p>
+        </div>
+        <div class="footer-col">
+          <ul class="footer-links">
+            <li><a href="#services">שירותים</a></li>
+            <li><a href="#how-it-works">איך זה עובד</a></li>
+            <li><a href="#faq">שאלות נפוצות</a></li>
+            <li><a href="#contact">קבע שיחה</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-social">
+          <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
